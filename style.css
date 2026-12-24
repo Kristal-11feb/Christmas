@@ -27,7 +27,11 @@
 
 body {
   min-height: 100vh;
-  background: radial-gradient(circle at top, var(--bg-1) 0%, var(--bg-2) 100%);
+  background:
+    radial-gradient(circle at 15% 15%, rgba(220, 240, 228, 0.8), transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(250, 218, 218, 0.65), transparent 50%),
+    linear-gradient(155deg, #f4f8f5 0%, #e7f0ea 50%, #f9ecea 100%);
+  background-attachment: fixed;
   font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   color: var(--ink);
   display: flex;

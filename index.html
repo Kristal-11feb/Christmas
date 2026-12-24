@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Bloom For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="ambient-petals" id="ambientPetals"></div>
+
+  <!-- Hidden endless background audio (configured in card.js) -->
+  <audio id="bgMusic" preload="auto"></audio>
+
+  <main class="stage" id="stage">
+    <div class="intro-text">
+      <h1 id="coverTitle">A Note &amp; Some Blooms</h1>
+      <p id="coverSubtitle">Someone planted this little garden just for you.</p>
+    </div>
+
+    <div class="experience-grid">
+      <div class="cover-photos" id="coverPhotos" aria-label="Cover memories"></div>
+
+      <div class="center-column">
+        <div class="bouquet-wrap">
+          <svg viewBox="0 0 390 255" width="100%" height="100%" aria-label="Animated blooming flower bouquet">
+            <defs>
+              <radialGradient id="roseGrad" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#ffa6bc" />
+                <stop offset="65%" stop-color="#e87a96" />
+                <stop offset="100%" stop-color="#c44e6b" />
+              </radialGradient>
+              <radialGradient id="coralGrad" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#ffc3b3" />
+                <stop offset="70%" stop-color="#f29b88" />
+                <stop offset="100%" stop-color="#d66d59" />
+              </radialGradient>
+            </defs>
+
+            <g class="sway">
+              <path class="stem" d="M195 250 Q192 175 195 82" />
+              <path class="stem" d="M195 250 Q155 180 124 108" />
+              <path class="stem" d="M195 250 Q235 180 266 108" />
+              <path class="stem" d="M195 250 Q132 195 78 148" />
+              <path class="stem" d="M195 250 Q258 195 312 148" />
+
+              <g transform="translate(160, 188) rotate(-32)">
+                <ellipse class="leaf-bloom l1" cx="0" cy="0" rx="22" ry="9" fill="var(--leaf)" />
+              </g>
+              <g transform="translate(230, 186) rotate(32)">
+                <ellipse class="leaf-bloom l2" cx="0" cy="0" rx="22" ry="9" fill="var(--leaf)" />
+              </g>
+              <g transform="translate(132, 162) rotate(-52)">
+                <ellipse class="leaf-bloom l3" cx="0" cy="0" rx="18" ry="8" fill="var(--leaf-light)" />
+              </g>
+              <g transform="translate(258, 162) rotate(52)">
+                <ellipse class="leaf-bloom l4" cx="0" cy="0" rx="18" ry="8" fill="var(--leaf-light)" />
+              </g>
+
+              <g class="f1" transform="translate(195, 76)">
+                <g class="bloom">
+                  <g class="petal-outer">
+                    <ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#roseGrad)" />
+                    <ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#roseGrad)" transform="rotate(60)" />
+                    <ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#roseGrad)" transform="rotate(120)" />
+                    <ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#roseGrad)" transform="rotate(180)" />
+                    <ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#roseGrad)" transform="rotate(240)" />
+                    <ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#roseGrad)" transform="rotate(300)" />
+                  </g>
+                  <circle r="15" fill="var(--petal-rose)" opacity="0.55" />
+                  <circle r="9" fill="var(--center)" />
+                  <circle cx="-2.5" cy="-2.5" r="2.5" fill="#fff3be" />
+                </g>
+              </g>
+
+              <g class="f2" transform="translate(124, 104)">
+                <g class="bloom">
+                  <g class="petal-outer">
+                    <ellipse cx="0" cy="-19" rx="12" ry="19" fill="url(#coralGrad)" />
+                    <ellipse cx="0" cy="-19" rx="12" ry="19" fill="url(#coralGrad)" transform="rotate(72)" />
+                    <ellipse cx="0" cy="-19" rx="12" ry="19" fill="url(#coralGrad)" transform="rotate(144)" />
+                    <ellipse cx="0" cy="-19" rx="12" ry="19" fill="url(#coralGrad)" transform="rotate(216)" />
+                    <ellipse cx="0" cy="-19" rx="12" ry="19" fill="url(#coralGrad)" transform="rotate(288)" />
+                  </g>
+                  <circle r="8.5" fill="#ffe082" />
+                </g>
+              </g>
+
+              <g class="f3" transform="translate(266, 104)">
+                <g class="bloom">
+                  <g class="petal-outer">
+                    <ellipse cx="0" cy="-19" rx="11" ry="19" fill="var(--petal-cream)" stroke="#e5c0ae" stroke-width="1.2" />
+                    <ellipse cx="0" cy="-19" rx="11" ry="19" fill="var(--petal-cream)" stroke="#e5c0ae" stroke-width="1.2" transform="rotate(60)" />
+                    <ellipse cx="0" cy="-19" rx="11" ry="19" fill="var(--petal-cream)" stroke="#e5c0ae" stroke-width="1.2" transform="rotate(120)" />
+                    <ellipse cx="0" cy="-19" rx="11" ry="19" fill="var(--petal-cream)" stroke="#e5c0ae" stroke-width="1.2" transform="rotate(180)" />
+                    <ellipse cx="0" cy="-19" rx="11" ry="19" fill="var(--petal-cream)" stroke="#e5c0ae" stroke-width="1.2" transform="rotate(240)" />
+                    <ellipse cx="0" cy="-19" rx="11" ry="19" fill="var(--petal-cream)" stroke="#e5c0ae" stroke-width="1.2" transform="rotate(300)" />
+                  </g>
+                  <circle r="9" fill="var(--center)" />
+                </g>
+              </g>
+
+              <g class="f4" transform="translate(78, 146)">
+                <g class="bloom">
+                  <path d="M-16 -2 C-18 -20, -4 -26, 0 -10 C4 -26, 18 -20, 16 -2 C16 14, -16 14, -16 -2 Z" fill="#d96b88" />
+                  <path d="M-9 2 C-10 -16, 0 -24, 0 -10 C0 -24, 10 -16, 9 2 C9 12, -9 12, -9 2 Z" fill="#f39ab2" />
+                </g>
+              </g>
+
+              <g class="f5" transform="translate(312, 146)">
+                <g class="bloom">
+                  <path d="M-16 -2 C-18 -20, -4 -26, 0 -10 C4 -26, 18 -20, 16 -2 C16 14, -16 14, -16 -2 Z" fill="#e28472" />
+                  <path d="M-9 2 C-10 -16, 0 -24, 0 -10 C0 -24, 10 -16, 9 2 C9 12, -9 12, -9 2 Z" fill="#ffb8a6" />
+                </g>
+              </g>
+
+              <polygon class="sparkle" points="145,52 148,59 155,62 148,65 145,72 142,65 135,62 142,59" />
+              <polygon class="sparkle" points="248,48 250,53 255,55 250,57 248,62 246,57 241,55 246,53" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="envelope-container" id="envelope" role="button" tabindex="0" aria-label="Open envelope">
+          <div class="envelope">
+            <div class="env-letter-peek"></div>
+            <div class="env-front"></div>
+            <div class="env-flap"></div>
+            <div class="wax-seal">✿</div>
+          </div>
+        </div>
+        <div class="tap-hint">Tap the wax seal to open</div>
+
+        <section class="letter-card" aria-live="polite">
+          <div class="letter-meta">
+            <div class="letter-greeting" id="letterGreeting"></div>
+            <div class="letter-date" id="letterDate"></div>
+          </div>
+          <div class="letter-body" id="letterBody"></div>
+          <div class="letter-footer">
+            <div>
+              <div class="signature-label" id="signatureLabel"></div>
+              <div class="signature-name" id="signatureName"></div>
+            </div>
+            <button class="replay-btn" id="replayBtn" type="button">Close &amp; Replay</button>
+          </div>
+        </section>
+      </div>
+
+      <aside class="side-photos" id="sidePhotos" aria-label="Scattered memories"></aside>
+    </div>
+  </main>
+
+  <script src="./card.js"></script>
+</body>
+</html>

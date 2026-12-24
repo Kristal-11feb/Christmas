@@ -9,20 +9,20 @@ const CARD_CONFIG = {
   // 1 song  -> loops endlessly by itself.
   // 2+ songs -> plays in order and loops back to song 1 endlessly.
   songs: [
-    "./music/song1.mp3"
+    "./song1.mp3"
     // "./music/song2.mp3"
   ],
   coverPhotos: [
-    { src: "./photos/1.jpeg", caption: "Unique Style" },
-    { src: "./photos/2.jpeg", caption: "New Looks" },
-    { src: "./photos/3.jpeg", caption: "Festival Pic" },
-    { src: "./photos/4.jpeg", caption: "Favorite days" }
+    { src: "./1.jpeg", caption: "Unique Style" },
+    { src: "./2.jpeg", caption: "New Looks" },
+    { src: "./3.jpeg", caption: "Festival Pic" },
+    { src: "./4.jpeg", caption: "Favorite days" }
   ],
   letterSidePhotos: [
-    { src: "./photos/1.jpeg", caption: "Dashing", tilt: "-9deg", x: "-10px", y: "0px" },
-    { src: "./photos/2.jpeg", caption: "Wonderful", tilt: "11deg", x: "18px", y: "-6px" },
-    { src: "./photos/3.jpeg", caption: "Fabolous", tilt: "-6deg", x: "-16px", y: "4px" },
-    { src: "./photos/4.jpeg", caption: "Stylish", tilt: "14deg", x: "12px", y: "-4px" }
+    { src: "./1.jpeg", caption: "Dashing", tilt: "-9deg", x: "-10px", y: "0px" },
+    { src: "./2.jpeg", caption: "Wonderful", tilt: "11deg", x: "18px", y: "-6px" },
+    { src: "./3.jpeg", caption: "Fabolous", tilt: "-6deg", x: "-16px", y: "4px" },
+    { src: "./4.jpeg", caption: "Stylish", tilt: "14deg", x: "12px", y: "-4px" }
   ],
   message: `Merry Christmas to one of my favorite person i have ever met! As this year is winding down and coming to an end, I just want to take a moment to realize and remind myself that how much grateful i am to have you in my life and how much i appreciate you. Honestly speaking, you are undoubtedly the only person that had made my year much better and probably the best, allowing me to end this year with many manyy wonderful memories with you that even though it's not stored anywhere else, will always be there in my mind forever which i'll never want to forget.....
 

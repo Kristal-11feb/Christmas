@@ -563,4 +563,23 @@ body {
     flex-wrap: wrap;
     justify-content: center;
   }
+  .stage.opened .experience-grid {
+  flex-wrap: wrap;
+}
+
+.stage.opened .side-photos {
+  display: contents;
+}
+
+.stage.opened .side-photos .polaroid:nth-child(-n + 2) {
+  order: -1;
+}
+
+.stage.opened .center-column {
+  order: 0;
+}
+
+.stage.opened .side-photos .polaroid:nth-child(n + 3) {
+  order: 1;
+}
 }
